@@ -1,0 +1,8 @@
+DEBUG - main debug
+INFO - main info
+WARN - main warn
+ERROR - main error
+main debug
+main info
+main warn
+main error

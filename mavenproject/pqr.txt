@@ -1,0 +1,8 @@
+ERROR	2025-01-31 06:05:31,706	0	mavenprojectlog4j.log4j	[main]	main error
+DEBUG	2025-01-31 06:07:04,037	0	mavenprojectlog4j.log4j	[main]	main debug
+INFO	2025-01-31 06:07:04,039	2	mavenprojectlog4j.log4j	[main]	main info
+WARN	2025-01-31 06:07:04,040	3	mavenprojectlog4j.log4j	[main]	main warn
+ERROR	2025-01-31 06:07:04,040	3	mavenprojectlog4j.log4j	[main]	main error
+INFO	2025-01-31 06:08:15,147	0	mavenprojectlog4j.log4j	[main]	main info
+WARN	2025-01-31 06:08:15,149	2	mavenprojectlog4j.log4j	[main]	main warn
+ERROR	2025-01-31 06:08:15,149	2	mavenprojectlog4j.log4j	[main]	main error
